@@ -1,0 +1,27 @@
+{
+  "name": "shopify-ai-readiness",
+  "version": "1.0.0",
+  "description": "Scan any Shopify store for AI shopping visibility (robots.txt AI crawlers, llms.txt, catalog completeness, and Product JSON-LD) and generate ready-to-paste fixes.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "shopify-ai-scan": "./bin/scan.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "scan": "node bin/scan.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "shopify",
+    "ai-visibility",
+    "aeo",
+    "geo",
+    "llms-txt",
+    "json-ld"
+  ],
+  "license": "MIT"
+}
